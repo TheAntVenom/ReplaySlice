@@ -9,3 +9,5 @@ coverage/
 public/
 .aistudio/
 .env.example
+.backup/
+release/
